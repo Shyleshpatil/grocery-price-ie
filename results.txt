@@ -1,0 +1,41 @@
+Smoke test run (UTC): 2026-12-23T18:28:30.185261+00:00
+
+## Tesco: CHECK - see details
+- requested: https://www.tesco.ie/shop/en-IE/search?query=tomato
+- status: 403
+- final_url: https://www.tesco.ie/shop/en-IE/search?query=tomato
+- bytes: 70902
+- markers: {'tomato': 0, '€': 0, 'clubcard': 0}
+- challenge_markers: none
+
+## Aldi: CHECK - see details
+- requested: https://www.aldi.ie/products/fresh-food/vegetables/k/1588161416978075002?sort=price_asc&page=3
+- status: 200
+- final_url: https://www.aldi.ie/products/fresh-food/vegetables/k/1588161416978075002?sort=price_asc&page=3
+- bytes: 849271
+- markers: {'tomato': 40, '€': 96}
+- challenge_markers: ['captcha']
+
+## SuperValu: CHECK - see details
+- requested: https://shop.supervalu.ie/sm/pickup/rsid/1709/categories/food-cupboard/tins-cans-packets-id-O200295
+- status: 200
+- final_url: https://shop.supervalu.ie/sm/pickup/rsid/1709/categories/food-cupboard/tins-cans-packets-id-O200295
+- bytes: 1935496
+- markers: {'tomato': 218, '€': 259, 'real rewards': 10}
+- challenge_markers: ['captcha']
+
+## Dunnes: CHECK - see details
+- requested: https://www.dunnesstoresgrocery.com/categories/tins-cans-packets/tinned-tomatoes-puree-id-48535
+- status: 403
+- final_url: https://www.dunnesstoresgrocery.com/categories/tins-cans-packets/tinned-tomatoes-puree-id-48535
+- bytes: 5806
+- markers: {'tomato': 3, '€': 0}
+- challenge_markers: ['just a moment']
+
+## Lidl: OK - prices visible
+- requested: https://www.lidl.ie/c/store/lidl-plus-offers/a10073407
+- status: 200
+- final_url: https://www.lidl.ie/c/store/lidl-plus-offers/a10073407
+- bytes: 1203324
+- markers: {'€': 522, 'lidl plus': 463}
+- challenge_markers: none
