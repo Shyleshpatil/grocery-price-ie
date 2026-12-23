@@ -11,17 +11,40 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shop: [aldi, supervalu, lidl]
     steps:
       - uses: actions/checkout@v4
-      - name: Collect Aldi, SuperValu, Lidl prices
+      - name: Collect ${{ matrix.shop }}
         run: |
-          python3 collectors/collect_aldi.py || echo "aldi failed"
-          python3 collectors/collect_supervalu.py || echo "supervalu failed"
-          python3 collectors/collect_lidl.py || echo "lidl failed"
-          ls -lh data/ || true
+          mkdir -p data
+          python3 collectors/collect_${{ matrix.shop }}.py
+          ls -lh data/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-${{ matrix.shop }}
+          path: data/
+          if-no-files-found: error
+  commit-data:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: data-*
+          path: incoming
+          merge-multiple: true
       - name: Commit data back
         run: |
+          ls -lh incoming/ || true
+          mkdir -p data
+          cp -v incoming/*.json data/ || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
