@@ -1,18 +1,18 @@
-Smoke test run (UTC): 2026-12-23T23:42:10.920019+00:00
+Smoke test run (UTC): 2026-12-23T23:42:55.925983+00:00
 
-## Tesco: CHECK - see details
+## Tesco: OK - prices visible
 - requested: https://www.tesco.ie/shop/en-IE/search?query=tomato
-- status: 403
+- status: 200
 - final_url: https://www.tesco.ie/shop/en-IE/search?query=tomato
-- bytes: 70900
-- markers: {'tomato': 0, '€': 0, 'clubcard': 0}
+- bytes: 653854
+- markers: {'tomato': 160, '€': 84, 'clubcard': 108}
 - challenge_markers: none
 
 ## Aldi: CHECK - see details
 - requested: https://www.aldi.ie/products/fresh-food/vegetables/k/1588161416978075002?sort=price_asc&page=3
 - status: 200
 - final_url: https://www.aldi.ie/products/fresh-food/vegetables/k/1588161416978075002?sort=price_asc&page=3
-- bytes: 849274
+- bytes: 849275
 - markers: {'tomato': 40, '€': 96}
 - challenge_markers: ['captcha']
 
@@ -28,7 +28,7 @@ Smoke test run (UTC): 2026-12-23T23:42:10.920019+00:00
 - requested: https://www.dunnesstoresgrocery.com/categories/tins-cans-packets/tinned-tomatoes-puree-id-48535
 - status: 403
 - final_url: https://www.dunnesstoresgrocery.com/categories/tins-cans-packets/tinned-tomatoes-puree-id-48535
-- bytes: 5799
+- bytes: 5792
 - markers: {'tomato': 3, '€': 0}
 - challenge_markers: ['just a moment']
 
