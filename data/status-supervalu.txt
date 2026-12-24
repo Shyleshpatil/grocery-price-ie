@@ -1,0 +1,84 @@
+supervalu outcome=success 2026-12-24T12:50:07Z
+total 4.7M
+-rw-r--r-- 1 runner runner   47 Dec 24 12:50 status-supervalu.txt
+-rw-r--r-- 1 runner runner 4.7M Dec 24 12:50 supervalu.json
+  Cheese/Counter Cheese: 74
+  Chilled Food/Páté, Olives & Dips: 73
+  Food Cupboard/Desserts & Sundries: 73
+  Milk, Yogurt, Butter & Eggs/Fresh Milk: 73
+  Fish & Seafood/Prepack Fresh Fish: 71
+  Frozen Foods/Frozen Pizza, Garlic Bread & Party: 71
+  Drinks/Juice: 70
+  Meat & Poultry/Beef: 64
+  Milk, Yogurt, Butter & Eggs/Dairy & Lactose Free: 61
+  Food Cupboard/Oils: 60
+  Frozen Foods/Frozen Fish & Seafood: 57
+  Frozen Foods/Frozen Poultry: 55
+  Fruit & Vegetables/Salads: 55
+  Cheese/Grated & Sliced: 52
+  Meat & Poultry/Bacon: 51
+  Food Cupboard/Sugar: 49
+  Chilled Food/Soup: 48
+  Frozen Foods/Frozen Vegetables: 47
+  Food Cupboard/Tea: 39
+  Cheese/Cheeseboards & Selections: 38
+  Household & Cleaning/Refuse Sacks & Bin Liners: 38
+  Household & Cleaning/Foil, Film, Wrap & Bags: 37
+  Household & Cleaning/Toilet Rolls: 37
+  Cheese/Cheddar: 36
+  Chilled Food/Salads: 36
+  Fruit & Vegetables/Potatoes: 36
+  Cheese/Continental & Speciality Cheese: 33
+  Drinks/Mixers: 31
+  Drinks/Kids: 28
+  Milk, Yogurt, Butter & Eggs/Cream & Custard: 28
+  Cheese/Snacking & Lunchbox: 27
+  Chilled Food/Pizza & Garlic Bread: 26
+  Household & Cleaning/Air Fresheners: 26
+  Household & Cleaning/Homeware: 26
+  Chilled Food/Savouries & Snacks: 25
+  Drinks/Smoothies: 25
+  Fish & Seafood/Fish Counter: 25
+  Cheese/Cooking Cheese: 24
+  Chilled Food/Party Foods: 24
+  Deli Counter/Cooked Meats: 22
+  Milk, Yogurt, Butter & Eggs/Eggs: 22
+  Household & Cleaning/Tissues: 21
+  Household & Cleaning/Stationery: 20
+  Cheese/Cottage & Cream Cheese: 19
+  Fruit & Vegetables/Herbs: 19
+  Meat & Poultry/Pork: 19
+  Frozen Foods/Frozen Vegetarian: 17
+  Household & Cleaning/Firelighters & Logs: 17
+  Household & Cleaning/Kitchen Rolls: 17
+  Frozen Foods/Frozen Pastry, Pies & Savouries: 16
+  Chilled Food/Snacking: 15
+  Household & Cleaning/Light Bulbs: 15
+  Chilled Food/Stuffing & Breadcrumbs: 14
+  Cheese/Singles, Spreads & Blocks: 13
+  Household & Cleaning/Shoe Care: 13
+  Household & Cleaning/Tableware & Partyware: 13
+  Chilled Food/Pasta & Sauces: 12
+  Household & Cleaning/Batteries: 11
+  Meat & Poultry/Lamb: 11
+  Meat & Poultry/Slow Cooked: 11
+  Household & Cleaning/Kitchenware: 9
+  Meat & Poultry/Prepared By Our Butcher: 9
+  Food Cupboard/Hot Drinks: 7
+  Frozen Foods/Frozen Burgers & Sausages: 7
+  Cheese/Lactose & Dairy Free: 6
+  Meat & Poultry/Game: 6
+  Cheese/Goats & Sheep Cheese: 5
+  Chilled Food/Eastern European: 4
+  Frozen Foods/Frozen Meals: 3
+  Cheese/Irish Farmhouse: 2
+  Deli Counter/Made In Store Salads: 2
+  Drinks/Health: 2
+  Drinks/Iced Tea: 2
+  Household & Cleaning/Fly & Bug Killers: 2
+  Deli Counter/Savouries: 1
+  Fish & Seafood/Prepared By Our Fishmonger: 1
+  Fruit & Vegetables/Fresh Flowers: 1
+  Household & Cleaning/Bbq: 1
+  Household & Cleaning/Christmas Crackers: 1
+  Household & Cleaning/Shopping Bags: 1
