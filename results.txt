@@ -1,10 +1,10 @@
-Smoke test run (UTC): 2026-12-24T12:11:38.514781+00:00
+Smoke test run (UTC): 2026-12-24T12:12:39.928735+00:00
 
 ## Tesco: CHECK - see details
 - requested: https://www.tesco.ie/shop/en-IE/search?query=tomato
 - status: 403
 - final_url: https://www.tesco.ie/shop/en-IE/search?query=tomato
-- bytes: 70906
+- bytes: 70908
 - markers: {'tomato': 0, '€': 0, 'clubcard': 0}
 - challenge_markers: none
 
@@ -20,7 +20,7 @@ Smoke test run (UTC): 2026-12-24T12:11:38.514781+00:00
 - requested: https://shop.supervalu.ie/sm/pickup/rsid/1709/categories/food-cupboard/tins-cans-packets-id-O200295
 - status: 200
 - final_url: https://shop.supervalu.ie/sm/pickup/rsid/1709/categories/food-cupboard/tins-cans-packets-id-O200295
-- bytes: 1935773
+- bytes: 1935821
 - markers: {'tomato': 218, '€': 259, 'real rewards': 10}
 - challenge_markers: ['captcha']
 
@@ -28,7 +28,7 @@ Smoke test run (UTC): 2026-12-24T12:11:38.514781+00:00
 - requested: https://www.dunnesstoresgrocery.com/categories/tins-cans-packets/tinned-tomatoes-puree-id-48535
 - status: 403
 - final_url: https://www.dunnesstoresgrocery.com/categories/tins-cans-packets/tinned-tomatoes-puree-id-48535
-- bytes: 5793
+- bytes: 5796
 - markers: {'tomato': 3, '€': 0}
 - challenge_markers: ['just a moment']
 
