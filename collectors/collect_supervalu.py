@@ -392,7 +392,7 @@ def main(argv=None):
                              "relative to this script)")
     parser.add_argument("--delay", type=float, default=1.0,
                         help="minimum seconds between request starts")
-    parser.add_argument("--max-seconds", type=float, default=1800,
+    parser.add_argument("--max-seconds", type=float, default=1500,
                         help="stop starting new pages after this many seconds "
                              "(0 = no time cap)")
     parser.add_argument("--max-products", type=int, default=0,

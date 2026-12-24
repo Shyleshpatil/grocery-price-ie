@@ -359,7 +359,11 @@ def main() -> int:
 
     raw = 0
     products = {}
+    deadline = time.monotonic() + 1200
     for url in pages:
+        if time.monotonic() > deadline:
+            print('note: time cap reached; returning partial data')
+            break
         if url not in html_by_url:
             time.sleep(DELAY_SECONDS)
             try:
@@ -391,7 +395,10 @@ def main() -> int:
                     if existing.get(field) in (None, "") and value not in (None, ""):
                         existing[field] = value
         page_counts[url] = kept
-        print(f"{url}  cards={len(cards)} kept={kept}")
+        print(f"{url}  cards={len(cards)} kept={kept}", flush=True)
+        if products:
+            OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+            OUT_PATH.write_text(json.dumps(sorted(products.values(), key=lambda p: ((p["category"] or ""), p["name"].lower())), indent=2, ensure_ascii=False) + "\n")
 
     result = sorted(
         products.values(), key=lambda p: ((p["category"] or ""), p["name"].lower())

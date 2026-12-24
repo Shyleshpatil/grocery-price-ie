@@ -421,7 +421,7 @@ def parse_tiles(page_html, category, checked_date):
     return products
 
 
-def collect(fetcher, max_pages_per_category, limit_categories=None):
+def collect(fetcher, max_pages_per_category, limit_categories=None, deadline=None, on_progress=None):
     checked_date = date.today().isoformat()
     categories = discover_categories(fetcher)
     if limit_categories:
@@ -431,11 +431,19 @@ def collect(fetcher, max_pages_per_category, limit_categories=None):
     products_by_id = {}
     capped = []
     for path in categories:
+        if deadline and time.monotonic() > deadline:
+            print('note: time cap reached; returning partial data')
+            break
         label = category_label(path)
         page_number = 1
         max_page = 1
         category_new = 0
         while page_number <= max_page:
+            if deadline and time.monotonic() > deadline:
+                print('note: time cap reached mid-category; returning partial data')
+                if on_progress and products_by_id:
+                    on_progress(sorted(products_by_id.values(), key=lambda p: (p["category"], p["name"].lower())))
+                return sorted(products_by_id.values(), key=lambda p: (p["category"], p["name"].lower()))
             if page_number > max_pages_per_category:
                 capped.append(path)
                 break
@@ -453,7 +461,9 @@ def collect(fetcher, max_pages_per_category, limit_categories=None):
             if not tiles or (page_number > 1 and not new_tiles):
                 break
             page_number += 1
-        print(f"  {label}: +{category_new} new (total {len(products_by_id)})")
+        print(f"  {label}: +{category_new} new (total {len(products_by_id)})", flush=True)
+        if on_progress:
+            on_progress(sorted(products_by_id.values(), key=lambda p: (p["category"], p["name"].lower())))
 
     if capped:
         print(f"note: page cap hit for {len(capped)} categories: {capped}")
@@ -471,6 +481,7 @@ def main(argv=None):
     parser.add_argument("--max-requests", type=int, default=700)
     parser.add_argument("--max-pages-per-category", type=int, default=50)
     parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
+    parser.add_argument("--max-seconds", type=float, default=1500, help="time cap; partial data written")
     parser.add_argument(
         "--limit-categories",
         type=int,
@@ -482,7 +493,13 @@ def main(argv=None):
     fetcher = Fetcher(delay=args.delay, max_requests=args.max_requests)
     started = time.monotonic()
     try:
-        products = collect(fetcher, args.max_pages_per_category, args.limit_categories)
+        def _partial(prods):
+            if prods:
+                args.out.parent.mkdir(parents=True, exist_ok=True)
+                args.out.write_text(json.dumps(prods, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        products = collect(fetcher, args.max_pages_per_category, args.limit_categories,
+                           deadline=started + args.max_seconds if args.max_seconds else None,
+                           on_progress=_partial)
     except BlockedError as error:
         print(f"BLOCKED: {error}", file=sys.stderr)
         print(
