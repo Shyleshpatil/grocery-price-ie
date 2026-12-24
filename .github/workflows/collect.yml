@@ -11,7 +11,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -19,15 +19,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Collect ${{ matrix.shop }}
+        id: collect
+        continue-on-error: true
         run: |
           mkdir -p data
-          python3 collectors/collect_${{ matrix.shop }}.py
+          set -o pipefail
+          python3 collectors/collect_${{ matrix.shop }}.py 2>&1 | tee collect-${{ matrix.shop }}.log
           ls -lh data/
+      - name: Record status
+        if: always()
+        run: |
+          mkdir -p data
+          echo "${{ matrix.shop }} outcome=${{ steps.collect.outcome }} $(date -u +%FT%TZ)" > data/status-${{ matrix.shop }}.txt
+          tail -n 50 collect-${{ matrix.shop }}.log >> data/status-${{ matrix.shop }}.txt || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: data-${{ matrix.shop }}
           path: data/
-          if-no-files-found: error
+          if-no-files-found: warn
   commit-data:
     needs: collect
     if: always()
@@ -36,6 +46,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           pattern: data-*
           path: incoming
@@ -44,7 +55,7 @@ jobs:
         run: |
           ls -lh incoming/ || true
           mkdir -p data
-          cp -v incoming/*.json data/ || true
+          cp -v incoming/* data/ || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
