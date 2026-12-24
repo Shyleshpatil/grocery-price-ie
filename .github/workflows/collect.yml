@@ -11,7 +11,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       matrix:
@@ -24,14 +24,16 @@ jobs:
         run: |
           mkdir -p data
           set -o pipefail
-          python3 collectors/collect_${{ matrix.shop }}.py 2>&1 | tee collect-${{ matrix.shop }}.log
-          ls -lh data/
+          timeout --signal=TERM 1680 python3 -u collectors/collect_${{ matrix.shop }}.py 2>&1 | tee collect-${{ matrix.shop }}.log
+          echo "collector exit: ${PIPESTATUS[0]}"
+          ls -lh data/ || true
       - name: Record status
         if: always()
         run: |
           mkdir -p data
           echo "${{ matrix.shop }} outcome=${{ steps.collect.outcome }} $(date -u +%FT%TZ)" > data/status-${{ matrix.shop }}.txt
-          tail -n 50 collect-${{ matrix.shop }}.log >> data/status-${{ matrix.shop }}.txt || true
+          ls -lh data/ >> data/status-${{ matrix.shop }}.txt || true
+          tail -n 80 collect-${{ matrix.shop }}.log >> data/status-${{ matrix.shop }}.txt || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
