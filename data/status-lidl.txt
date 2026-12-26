@@ -1,11 +1,11 @@
-lidl outcome=success 2026-12-25T12:32:04Z
+lidl outcome=success 2026-12-26T11:53:52Z
 total 7.0M
--rw-r--r-- 1 runner runner 2.2M Dec 25 12:31 aldi.json
--rw-r--r-- 1 runner runner  70K Dec 25 12:32 lidl.json
--rw-r--r-- 1 runner runner 3.2K Dec 25 12:31 status-aldi.txt
--rw-r--r-- 1 runner runner   42 Dec 25 12:32 status-lidl.txt
--rw-r--r-- 1 runner runner 3.0K Dec 25 12:31 status-supervalu.txt
--rw-r--r-- 1 runner runner 4.7M Dec 25 12:31 supervalu.json
+-rw-r--r-- 1 runner runner 2.2M Dec 26 11:52 aldi.json
+-rw-r--r-- 1 runner runner  70K Dec 26 11:53 lidl.json
+-rw-r--r-- 1 runner runner 3.2K Dec 26 11:52 status-aldi.txt
+-rw-r--r-- 1 runner runner   42 Dec 26 11:53 status-lidl.txt
+-rw-r--r-- 1 runner runner 3.0K Dec 26 11:52 status-supervalu.txt
+-rw-r--r-- 1 runner runner 4.7M Dec 26 11:52 supervalu.json
 Discovered 26 pages to collect
 https://www.lidl.ie/c/store/lidl-plus-offers/a10073407  cards=96 kept=65
 https://www.lidl.ie/c/store/big-brands/a10063396  cards=45 kept=26
