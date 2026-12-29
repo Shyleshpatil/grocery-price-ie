@@ -1,41 +1,41 @@
-lidl outcome=success 2026-12-26T11:53:52Z
+lidl outcome=success 2026-12-29T13:52:04Z
 total 7.0M
--rw-r--r-- 1 runner runner 2.2M Dec 26 11:52 aldi.json
--rw-r--r-- 1 runner runner  70K Dec 26 11:53 lidl.json
--rw-r--r-- 1 runner runner 3.2K Dec 26 11:52 status-aldi.txt
--rw-r--r-- 1 runner runner   42 Dec 26 11:53 status-lidl.txt
--rw-r--r-- 1 runner runner 3.0K Dec 26 11:52 status-supervalu.txt
--rw-r--r-- 1 runner runner 4.7M Dec 26 11:52 supervalu.json
+-rw-r--r-- 1 runner runner 2.2M Dec 29 13:51 aldi.json
+-rw-r--r-- 1 runner runner  83K Dec 29 13:52 lidl.json
+-rw-r--r-- 1 runner runner 3.4K Dec 29 13:51 status-aldi.txt
+-rw-r--r-- 1 runner runner   42 Dec 29 13:52 status-lidl.txt
+-rw-r--r-- 1 runner runner 3.2K Dec 29 13:51 status-supervalu.txt
+-rw-r--r-- 1 runner runner 4.7M Dec 29 13:51 supervalu.json
 Discovered 26 pages to collect
-https://www.lidl.ie/c/store/lidl-plus-offers/a10073407  cards=96 kept=65
-https://www.lidl.ie/c/store/big-brands/a10063396  cards=45 kept=26
-https://www.lidl.ie/c/store/christmas-deluxe-food/a10059111  cards=13 kept=8
+https://www.lidl.ie/c/store/lidl-plus-offers/a10073407  cards=97 kept=80
+https://www.lidl.ie/c/store/big-brands/a10063396  cards=45 kept=33
+https://www.lidl.ie/c/store/christmas-deluxe-food/a10059111  cards=13 kept=12
 https://www.lidl.ie/c/store/christmas-flowers/a10085379  cards=11 kept=9
 https://www.lidl.ie/c/store/fitness-crivit-find-your-move/a10072752  cards=25 kept=0
 https://www.lidl.ie/c/store/healthy-january/a10062516  cards=21 kept=5
 https://www.lidl.ie/c/store/middle-aisle-highlights/a10027271  cards=42 kept=2
-https://www.lidl.ie/c/store/new-year-s-offers/a10061756  cards=15 kept=11
+https://www.lidl.ie/c/store/new-year-s-offers/a10061756  cards=15 kept=12
 https://www.lidl.ie/c/store/office/a10062720  cards=21 kept=0
 https://www.lidl.ie/c/store/parkside-you-got-this/a10066273  cards=70 kept=0
-https://www.lidl.ie/c/store/super-savers/a10028883  cards=11 kept=6
+https://www.lidl.ie/c/store/super-savers/a10028883  cards=11 kept=10
 https://www.lidl.ie/h/bakery/h10096086  cards=6 kept=6
 https://www.lidl.ie/h/cereals-spreads/h10096153  cards=1 kept=0
 https://www.lidl.ie/h/cheese-dairy-eggs/h10095761  cards=21 kept=6
 https://www.lidl.ie/h/coffee-tea-cocoa/h10071683  cards=1 kept=1
 https://www.lidl.ie/h/confectionery-snacks/h10096205  cards=11 kept=11
-https://www.lidl.ie/h/drinks/h10071022  cards=4 kept=0
-https://www.lidl.ie/h/fish-seafood/h10071050  cards=1 kept=0
+https://www.lidl.ie/h/drinks/h10071022  cards=4 kept=1
+https://www.lidl.ie/h/fish-seafood/h10071050  cards=1 kept=1
 https://www.lidl.ie/h/food-cupboard/h10096095  cards=3 kept=2
-https://www.lidl.ie/h/frozen-food-frozen-food/h10071049  cards=15 kept=11
-https://www.lidl.ie/h/fruit-vegetables/h10071012  cards=2 kept=1
-https://www.lidl.ie/h/meat-poultry/h10095752  cards=40 kept=27
+https://www.lidl.ie/h/frozen-food-frozen-food/h10071049  cards=15 kept=14
+https://www.lidl.ie/h/fruit-vegetables/h10071012  cards=7 kept=5
+https://www.lidl.ie/h/meat-poultry/h10095752  cards=40 kept=34
 https://www.lidl.ie/h/oils-condiments-sauces/h10096110  cards=3 kept=2
 https://www.lidl.ie/h/ready-made-meals/h10071020  cards=8 kept=5
-https://www.lidl.ie/h/wine-beer-spirits/h10096268  cards=45 kept=30
-https://www.lidl.ie/  cards=11 kept=11
+https://www.lidl.ie/h/wine-beer-spirits/h10096268  cards=46 kept=37
+https://www.lidl.ie/  cards=0 kept=0
 
-Wrote 116 products to /home/runner/work/grocery-price-ie/grocery-price-ie/data/lidl.json
-Raw cards seen: 542; skipped: {'expired_offer': 44, 'future_offer_not_yet_in_store': 153, 'no_published_price': 1, 'non_grocery_category': 99}
-With Lidl Plus price: 81 | Lidl-Plus-only (no shelf published): 21 | with pack_size: 15 | with unit_price: 0
-By section: {'Lidl Plus Offers': 65, 'meat-poultry': 16, 'Christmas Flowers': 9, 'Christmas Deluxe Food': 8, 'Healthy January': 5, 'confectionery-snacks': 4, "New Year's Offers": 3, 'Middle Aisle Highlights': 2, 'wine-beer-spirits': 2, 'Big Brands': 1, 'oils-condiments-sauces': 1}
-By category: {'Food and near food/Meat & Poultry/Poultry': 20, 'Food and near food/Candy & Snacks/Chocolate products': 10, 'Food and near food/Flowers & plants/Flowers & Plants': 8, 'Wine, beer, and spirits/Beer & Cider': 8, 'Food and near food/Frozen food (Frozen food)/Frozen meals': 6, 'Wine, beer, and spirits/Wine/White wine': 6, 'Food and near food/Bakery/Rolls & Small Baked Goods': 5, 'Food and near food/Cheese, dairy products & eggs/Desserts': 4, 'Food and near food/Meat & Poultry/Beef': 4, 'Food and near food/Ready meals/Chilled ready-to-eat meals': 4, 'Food and near food/Meat & Poultry/Sausage & Cold Cuts': 3, 'Wine, beer, and spirits/Champagne, sparkling wine & Co./Prosecco': 3, 'Wine, beer, and spirits/Spirits/Liqueur': 3, 'Food and near food/Food Cupboard/Soups & Sauces': 2, 'Food and near food/Frozen food (Frozen food)/Frozen Fruit & Vegetables': 2}
+Wrote 139 products to /home/runner/work/grocery-price-ie/grocery-price-ie/data/lidl.json
+Raw cards seen: 538; skipped: {'expired_offer': 49, 'future_offer_not_yet_in_store': 60, 'no_published_price': 1, 'non_grocery_category': 140}
+With Lidl Plus price: 104 | Lidl-Plus-only (no shelf published): 22 | with pack_size: 15 | with unit_price: 0
+By section: {'Lidl Plus Offers': 80, 'meat-poultry': 16, 'Christmas Deluxe Food': 12, 'Christmas Flowers': 9, 'Healthy January': 5, 'confectionery-snacks': 4, 'Super Savers!': 4, "New Year's Offers": 3, 'Middle Aisle Highlights': 2, 'wine-beer-spirits': 2, 'Big Brands': 1, 'oils-condiments-sauces': 1}
+By category: {'Food and near food/Meat & Poultry/Poultry': 23, 'Wine, beer, and spirits/Beer & Cider': 12, 'Food and near food/Candy & Snacks/Chocolate products': 10, 'Food and near food/Flowers & plants/Flowers & Plants': 8, 'Food and near food/Frozen food (Frozen food)/Frozen meals': 7, 'Food and near food/Meat & Poultry/Beef': 6, 'Wine, beer, and spirits/Wine/White wine': 6, 'Food and near food/Bakery/Rolls & Small Baked Goods': 5, 'Food and near food/Cheese, dairy products & eggs/Desserts': 4, 'Food and near food/Fruit & vegetables/Vegetables': 4, 'Food and near food/Ready meals/Chilled ready-to-eat meals': 4, 'Wine, beer, and spirits/Spirits/Liqueur': 4, 'Food and near food/Frozen food (Frozen food)/Frozen Pizza & Snacks': 3, 'Food and near food/Meat & Poultry/Sausage & Cold Cuts': 3, 'Wine, beer, and spirits/Champagne, sparkling wine & Co./Prosecco': 3}
