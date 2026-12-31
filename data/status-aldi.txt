@@ -1,19 +1,18 @@
-aldi outcome=success 2026-12-28T14:48:43Z
+aldi outcome=success 2026-12-31T13:28:26Z
 total 7.0M
--rw-r--r-- 1 runner runner 2.2M Dec 28 14:48 aldi.json
--rw-r--r-- 1 runner runner  70K Dec 28 14:44 lidl.json
--rw-r--r-- 1 runner runner   42 Dec 28 14:48 status-aldi.txt
--rw-r--r-- 1 runner runner 3.7K Dec 28 14:44 status-lidl.txt
--rw-r--r-- 1 runner runner 3.2K Dec 28 14:44 status-supervalu.txt
--rw-r--r-- 1 runner runner 4.7M Dec 28 14:44 supervalu.json
-     31  Fresh Food / Fish
-     29  Chilled Food / Milk
+-rw-r--r-- 1 runner runner 2.2M Dec 31 13:28 aldi.json
+-rw-r--r-- 1 runner runner  83K Dec 31 13:24 lidl.json
+-rw-r--r-- 1 runner runner   42 Dec 31 13:28 status-aldi.txt
+-rw-r--r-- 1 runner runner 3.7K Dec 31 13:24 status-lidl.txt
+-rw-r--r-- 1 runner runner 3.2K Dec 31 13:24 status-supervalu.txt
+-rw-r--r-- 1 runner runner 4.7M Dec 31 13:24 supervalu.json
      28  Chilled Food / Soups
      26  Food Cupboard / Desserts
      26  Frozen Food / Party Food Snacks Pies
      26  Frozen Food / Vegetables Sides
      25  Chilled Food / Pizza Pasta Garlic Bread
      25  Specialbuys / Gifts For Pets
+     25  Specialbuys / Kitchen
      23  Chilled Food / Sides Starters
      23  Drinks / Tea
      23  Frozen Food / Ready Meals
@@ -21,19 +20,19 @@ total 7.0M
      21  Baby Toddler / Nappies
      21  Health Beauty / Bath Shower Soap
      20  Bakery / Breakfast Pastries
+     20  Specialbuys / Home
      18  Bakery / Wraps Naans Pittas Thins
      18  Pet Care / Dog Food
-     18  Specialbuys / Home
+     17  Bakery / Sweet Treats
      17  Health Beauty / Vitamins Supplements
      16  Baby Toddler / Baby Snacks Finger Food
      16  Bakery / Bread Rolls
      16  Fresh Food / Breaded Fish Fishcakes
-     16  Specialbuys / Electricals
-     15  Bakery / Sweet Treats
      15  Drinks / Water
      15  Frozen Food / Frozen Vegetarian Food
      15  Health Beauty / Medicine
      15  Home Essentials / Laundry
+     15  Specialbuys / Electricals
      15  Specialbuys / Gifts For Grown Ups
      14  Chilled Food / Eggs
      14  Specialbuys / Sports And Leisure
@@ -57,8 +56,9 @@ total 7.0M
       7  Drinks / Tonic Mixers
       7  Health Beauty / Deodorants
       6  Home Essentials / Candles Reed Diffusers
+      6  Specialbuys / Gifts For Kids
       5  Alcohol / No Low Alcohol
-      4  Baby Toddler / Baby Formula
+      5  Baby Toddler / Baby Formula
       4  Christmas New Year / Mains
       4  Drinks / Hot Chocolate Malted Drinks
       4  Fresh Food / Game Venison
@@ -66,13 +66,13 @@ total 7.0M
       4  Health Beauty / Shaving Hair Removal
       4  Home Essentials / Air Fresheners
       4  Pet Care / Dog Treats
-      4  Specialbuys / Home Gifts
       4  Specialbuys / Pets
       4  Specialbuys / Toys
       3  Christmas New Year / Cheeseboard
       3  Christmas New Year / Starters
       3  Health Beauty / Bladder Weakness
       3  Home Essentials / Carrier Bags
+      3  Specialbuys / Home Gifts
       2  Alcohol / Port Sherry Fortified Wine
       2  Chilled Food / Meat Substitutes
       2  Christmas New Year
