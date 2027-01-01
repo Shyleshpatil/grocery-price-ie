@@ -1,11 +1,11 @@
-aldi outcome=success 2026-12-31T13:28:26Z
+aldi outcome=success 2027-01-01T13:57:22Z
 total 7.0M
--rw-r--r-- 1 runner runner 2.2M Dec 31 13:28 aldi.json
--rw-r--r-- 1 runner runner  83K Dec 31 13:24 lidl.json
--rw-r--r-- 1 runner runner   42 Dec 31 13:28 status-aldi.txt
--rw-r--r-- 1 runner runner 3.7K Dec 31 13:24 status-lidl.txt
--rw-r--r-- 1 runner runner 3.2K Dec 31 13:24 status-supervalu.txt
--rw-r--r-- 1 runner runner 4.7M Dec 31 13:24 supervalu.json
+-rw-r--r-- 1 runner runner 2.2M Jan  1 13:57 aldi.json
+-rw-r--r-- 1 runner runner  83K Jan  1 13:53 lidl.json
+-rw-r--r-- 1 runner runner   42 Jan  1 13:57 status-aldi.txt
+-rw-r--r-- 1 runner runner 3.7K Jan  1 13:53 status-lidl.txt
+-rw-r--r-- 1 runner runner 3.2K Jan  1 13:53 status-supervalu.txt
+-rw-r--r-- 1 runner runner 4.7M Jan  1 13:53 supervalu.json
      28  Chilled Food / Soups
      26  Food Cupboard / Desserts
      26  Frozen Food / Party Food Snacks Pies
@@ -46,11 +46,11 @@ total 7.0M
      10  Health Beauty / Dental Care
      10  Health Beauty / Skin Care
      10  Specialbuys / Motoring And Travel
+      9  Fresh Food / Seafood Prawns
       9  Frozen Food / Fruit Smoothies
       9  Health Beauty / Shampoo Hair Care
       8  Alcohol / Rose Wine
       8  Fresh Food / Pudding Stuffing
-      8  Fresh Food / Seafood Prawns
       8  Home Essentials / Food Bags Foil Cling Film
       7  Christmas New Year / Desserts Sweet Treats
       7  Drinks / Tonic Mixers
