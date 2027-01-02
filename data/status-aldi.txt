@@ -1,12 +1,11 @@
-aldi outcome=success 2027-01-01T13:57:22Z
+aldi outcome=success 2027-01-02T12:37:23Z
 total 7.0M
--rw-r--r-- 1 runner runner 2.2M Jan  1 13:57 aldi.json
--rw-r--r-- 1 runner runner  83K Jan  1 13:53 lidl.json
--rw-r--r-- 1 runner runner   42 Jan  1 13:57 status-aldi.txt
--rw-r--r-- 1 runner runner 3.7K Jan  1 13:53 status-lidl.txt
--rw-r--r-- 1 runner runner 3.2K Jan  1 13:53 status-supervalu.txt
--rw-r--r-- 1 runner runner 4.7M Jan  1 13:53 supervalu.json
-     28  Chilled Food / Soups
+-rw-r--r-- 1 runner runner 2.2M Jan  2 12:37 aldi.json
+-rw-r--r-- 1 runner runner  83K Jan  2 12:33 lidl.json
+-rw-r--r-- 1 runner runner   42 Jan  2 12:37 status-aldi.txt
+-rw-r--r-- 1 runner runner 3.7K Jan  2 12:33 status-lidl.txt
+-rw-r--r-- 1 runner runner 3.2K Jan  2 12:33 status-supervalu.txt
+-rw-r--r-- 1 runner runner 4.7M Jan  2 12:33 supervalu.json
      26  Food Cupboard / Desserts
      26  Frozen Food / Party Food Snacks Pies
      26  Frozen Food / Vegetables Sides
@@ -16,11 +15,12 @@ total 7.0M
      23  Chilled Food / Sides Starters
      23  Drinks / Tea
      23  Frozen Food / Ready Meals
-     23  Home Essentials / Toilet Roll Kitchen Roll Tissues
+     22  Home Essentials / Toilet Roll Kitchen Roll Tissues
      21  Baby Toddler / Nappies
      21  Health Beauty / Bath Shower Soap
      20  Bakery / Breakfast Pastries
-     20  Specialbuys / Home
+     19  Specialbuys / Clothing
+     19  Specialbuys / Home
      18  Bakery / Wraps Naans Pittas Thins
      18  Pet Care / Dog Food
      17  Bakery / Sweet Treats
@@ -32,19 +32,19 @@ total 7.0M
      15  Frozen Food / Frozen Vegetarian Food
      15  Health Beauty / Medicine
      15  Home Essentials / Laundry
-     15  Specialbuys / Electricals
-     15  Specialbuys / Gifts For Grown Ups
      14  Chilled Food / Eggs
      14  Specialbuys / Sports And Leisure
      13  Home Essentials / Flowers
      13  Pet Care / Cat Food
      12  Baby Toddler / Wipes Creams Nappy Sacks
-     12  Fresh Food / Lamb
      11  Alcohol / Prosecco Champagne Sparkling Wine
      11  Home Essentials / Dishwashing
      10  Bakery / Bagels
+     10  Fresh Food / Lamb
      10  Health Beauty / Dental Care
      10  Health Beauty / Skin Care
+     10  Specialbuys / Electricals
+     10  Specialbuys / Gifts For Grown Ups
      10  Specialbuys / Motoring And Travel
       9  Fresh Food / Seafood Prawns
       9  Frozen Food / Fruit Smoothies
@@ -72,17 +72,17 @@ total 7.0M
       3  Christmas New Year / Starters
       3  Health Beauty / Bladder Weakness
       3  Home Essentials / Carrier Bags
-      3  Specialbuys / Home Gifts
       2  Alcohol / Port Sherry Fortified Wine
       2  Chilled Food / Meat Substitutes
       2  Christmas New Year
-      2  Specialbuys / Health And Beauty
       1  Bakery / Scones Teacakes
       1  Christmas New Year / Party Food
       1  Christmas New Year / Sides Trimmings Sauces
       1  Fresh Food / Stir Fry Vegetables Sauce Noodles
       1  Health Beauty / Cotton Wool Buds
+      1  Home Essentials / Batteries
       1  Pet Care / Cat Litter
       1  Pet Care / Cat Treats
       1  Pet Care / Dog Accessories
       1  Specialbuys / Garden
+      1  Specialbuys / Health And Beauty
